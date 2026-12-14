@@ -111,7 +111,7 @@ public class Triangle {
      * @return the average length of the sides as an integer.
      */
     public int getAverageLength() {
-        // LEGACY BUG: divides sideC by 3 first due to precedence!
+        // LEGACY BUG: divides sideC by 3 first due to precedence!!
         return getPerimeter() / 3;
     }
 
