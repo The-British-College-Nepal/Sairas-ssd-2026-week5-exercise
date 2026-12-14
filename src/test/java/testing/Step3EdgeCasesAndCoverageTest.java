@@ -12,7 +12,7 @@ import org.junit.jupiter.params.provider.CsvSource;
  * 
  * Verifies that:
  * 1. setSides handles negative inputs safely with Math.abs.
- * 2. setSides(int length, int other) correctly updates sides.
+ * 2. setSides(int length, int other) correctly updates sideds.
  * 3. Triangle calculation bugs have been fully fixed.
  * 
  * @author mdixon (adapted by Sudan Pudasaini)
